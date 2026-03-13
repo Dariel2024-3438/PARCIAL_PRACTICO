@@ -9,3 +9,5 @@ Con este programa se demuestra el uso de clases, herencia, propiedades, construc
 
 
 ima: captura del programa
+
+comentario : profe como la captura no se queria cargar la subi con el pdf como usted nos dejo .
